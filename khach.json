@@ -1,11 +1,11 @@
 {
- "latest": "1.3.131",
+ "latest": "1.3.132",
  "min": "1.3.121",
- "date": "23/12/2026",
+ "date": "24/12/2026",
  "notes": [
-  "Lịch theo ngày: nhắc xác nhận quyền dùng video trước giờ đăng",
-  "AI viết mô tả tự thử lại khi mạng chậm"
+  "Story lỗi thì dừng luôn, thêm nút Dừng Story và Dừng bài",
+  "Lịch theo ngày: nhắc xác nhận quyền dùng video trước giờ đăng"
  ],
  "url": "https://seen241097-hue.github.io/mkt-tallc/",
- "sha256": "883b0228b6750f7518c4e8cd5d32677ca59e0528ac18557e0372014d06be1220"
+ "sha256": "39cf65de1a06f147e6c9187a64a28a10bd16134318eae927692e474e05f55226"
 }
