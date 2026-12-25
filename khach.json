@@ -1,11 +1,11 @@
 {
- "latest": "1.3.134",
+ "latest": "1.3.135",
  "min": "1.3.121",
  "date": "25/12/2026",
  "notes": [
-  "Quảng cáo: chọn camp đặt tên nhóm, xuất số KH và chi tiêu theo nhóm",
-  "Story lỗi thì dừng luôn, thêm nút Dừng"
+  "Báo cáo quảng cáo: camp landing page đếm theo lượt nhấp ra trang đích",
+  "Thêm cột Tin nhắn, Đăng ký, Lượt mua"
  ],
  "url": "https://seen241097-hue.github.io/mkt-tallc/",
- "sha256": "08b0b3196b248e04005461b0d177be024012b96a51abaa27a1d930942867518a"
+ "sha256": "e75154b1b7f2f08bc172153de4bb2c1df70aef02166cb42f996c44d053e60301"
 }
