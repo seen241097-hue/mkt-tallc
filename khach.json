@@ -1,10 +1,10 @@
 {
- "latest": "1.3.139",
+ "latest": "1.3.140",
  "min": "1.3.121",
  "date": "26/12/2026",
  "notes": [
-  "Chat Pancake: dạy AI theo cách chat của nhân viên, đọc đơn, gợi ý thẻ"
+  "Dạy AI từ tất cả đoạn chat trong 3 tháng, dừng rồi học tiếp được"
  ],
  "url": "https://seen241097-hue.github.io/mkt-tallc/",
- "sha256": "d4cbc4a415c41ce3dc9c5bf2f99101442152ffcb2f7a97e63ab6bf51eb601dc8"
+ "sha256": "cfab1dd098d6830eff100810b63f3bc6688c3080e65bd597bb56779277877226"
 }
