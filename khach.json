@@ -1,10 +1,10 @@
 {
- "latest": "1.3.148",
+ "latest": "1.3.149",
  "min": "1.3.121",
  "date": "28/12/2026",
  "notes": [
-  "AI trực Page: trả lời cả khách nhắn trước lúc bật, lo 10 khách cùng lúc"
+  "AI trực Page gửi nguyên câu trả lời nhanh kèm ảnh, nút bật và chạy thử tách riêng"
  ],
  "url": "https://seen241097-hue.github.io/mkt-tallc/",
- "sha256": "7a6c2bdc8b01544cede0c174108439b6c2907560bd174b9c027dd46d380e2b49"
+ "sha256": "6fd8b962d88015d58919bd342aab310c3b286a303d1606363f450f779e731e16"
 }
